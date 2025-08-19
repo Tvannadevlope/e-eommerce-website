@@ -1,0 +1,110 @@
+.payment-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(204, 144, 144, 0.826);
+}
+
+.payment-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* .payment-form label {
+  font-weight: 500;
+} */
+
+.payment-form input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  /* Add */
+  transition: border-color 0.3s ease;
+
+}
+
+/* add */
+.payment-form input:focus {
+  border-color: #1a73e8;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  /* add */
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  /* add */
+  min-width: 140px
+}
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  /* add */
+  gap:  12px;
+}
+.back-btn,
+.pay-btn {
+  padding: 14px;
+  background-color: #1a73e8;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  /* add */
+  flex: 1;
+}
+.back-btn {
+  background-color: #125bd6;
+}
+
+
+.payment-summary {
+  margin-top: 30px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+}
+
+.payment-summary h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.summary-row.total {
+  font-weight: bold;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+  padding-top: 10px;
+  color: rgb(231, 13, 13);
+}
+.payment-summary p {
+  margin: 0;
+  font-size: 16px;
+}

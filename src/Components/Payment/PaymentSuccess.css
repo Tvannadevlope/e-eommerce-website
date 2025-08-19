@@ -1,0 +1,41 @@
+.payment-success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+}
+
+.payment-success-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.payment-success-card h1 {
+  color: #2ecc71;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.payment-success-card p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.home-btn {
+  margin-top: 24px;
+  padding: 14px 24px;
+  background-color: #1a73e8;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #125bd6;
+}

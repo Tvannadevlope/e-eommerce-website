@@ -1,0 +1,12 @@
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  text-align: center;
+  width: 250px;
+  margin: 1rem;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+}
